@@ -1,69 +1,83 @@
-# Getting Started with Create React App
+my_reactjs_calculator
+Welcome to My ReactJS Calculator
+Task
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+The goal of this project is to build a simple yet functional ReactJS calculator application.
+The challenge is to apply core React concepts—components, props, state, and event handling—to create an interactive user interface that performs basic arithmetic operations while respecting project structure and best practices.
 
-## Available Scripts
+Description
 
-In the project directory, you can run:
+This project is a single-page React application that acts as a basic calculator.
+It allows users to:
 
-### `npm start`
+Perform basic arithmetic operations: addition (+), subtraction (-), multiplication (*), and division (/)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Chain multiple operations in sequence
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+View the result instantly on the screen
 
-### `npm test`
+Clear the buffer to start a new calculation
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The application is built using React components, with one component per file.
+Each component has its own associated CSS file to keep styling modular and maintainable.
+The UI is styled creatively using custom CSS to resemble a real calculator.
 
-### `npm run build`
+The application is deployed to the cloud, and the live URL is stored in my_reactjs_calculator_url.txt as required.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Installation
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+To run this project locally, follow these steps:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+git clone <repository_url>
+cd my_reactjs_calculator
+npm install
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Make sure you have Node.js and npm installed on your system.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Usage
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+To start the application locally:
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+npm start
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Open your browser and go to http://localhost:3000
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Use the calculator interface to perform arithmetic operations
 
-### Code Splitting
+Click the clear button to reset the calculator
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The app runs as a single-route React application.
 
-### Analyzing the Bundle Size
+Project Structure
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+src/ – Main source folder
 
-### Making a Progressive Web App
+src/components/ – Additional React components
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Each component has:
 
-### Advanced Configuration
+One .js file
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+One corresponding .css file
 
-### Deployment
+.gitignore excludes node_modules/
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Deployment
+
+The project is hosted in the cloud (Netlify / AWS / GCloud / Azure).
+The live application URL is provided in:
+
+my_reactjs_calculator_url.txt
+
+
+(Only the URL, nothing else.)
+
+The Core Team
+
+👤 chude_c
+Built as part of a ReactJS learning project.
 
 ### `npm run build` fails to minify
 
